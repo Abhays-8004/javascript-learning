@@ -10,3 +10,6 @@
 //null - it is type and standalone value both because we can assign null as a value 
 // undifined - when we did not assign any value to a veriable 
 //symbol - this is used to specify the uniqueness of the component
+
+console.log(typeof null) // this will return object because it is a type and standalone value both
+console.log(typeof undefined) // this will return undefined because it is a type and standalone value both
