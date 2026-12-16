@@ -1,4 +1,7 @@
-// singleton created when we create an object using object literal syntax
+// singleton created when we create an object using class and constuctor function. 
+// It is a design pattern which is used to create a single instance of an object and 
+// it is used when we want to create a single instance of an object and we want to share 
+// that instance across the application.
 // Object.create it is a method which is used to create a new object and
 //  it takes an object as an argument and returns a new object which is linked to the prototype of 
 // the object passed as an argument.
@@ -59,3 +62,20 @@ console.log(JsUser);
 //   greetingTwo: [Function (anonymous)],
 //   Symbol(key1): 'mykey1'
 // }
+
+
+const student = {
+    name: "Abhay",
+    age: 22,
+    branch: "CSE",
+    isGraduated: true
+};
+
+// Adding a property
+student.city = "Unnao";
+
+// Updating a property
+student.age = 23;
+
+// Deleting a property
+delete student.branch;
