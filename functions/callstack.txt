@@ -1,0 +1,24 @@
+javascript execution context ----------------- how javascript run the code 
+javascript is single threded 
+we have two types 
+1 - global execution context - this is stored in this keyword in browser this refer to the window object and in nodejs refer to some other
+2- functional execution context 
+
+3 - eval execution context - it is actually a property of the global object
+
+
+execution happens in two phases 
+1 - memory creation  phase - in this only memory get allocated to the variables
+2  - execution phase - 
+
+
+steps how it works 
+
+1.JS creates Global excution context 
+2.Next it creates memory phase
+3.Memory phase - In this phase,the variables are set to undefined 
+  until the execution phase(next phase) and the functions are set to their definitions.
+4.Next it creates the execution phase
+5.Execution phase - In this phase,the variables are initialsed to given values and 
+  when the function s are called,it creates a memory phase and execution phase for the function 
+  just like the main one.
