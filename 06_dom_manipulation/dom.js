@@ -8,7 +8,7 @@ title.innerText //it will give the text which is shown on the web page
 
 document.getElementsByClassName("test");// it return html collections it is different from the nodelist 
 document.querySelector('h1') // so it will return the first h1 of the page
-document.querySelector('#title')//this for the class selector
-document.querySelector('.heading')//this for the id selector
+document.querySelector('#title')//this for the id selector
+document.querySelector('.heading')//this for the class selector
 const nodelist = document.querySelectorAll('li');//it will return all the li and return al nodelist which is look like and array
 
